@@ -6,9 +6,9 @@
 // @author       Mystery Inc.
 // @icon         https://i.ibb.co/x8JQX8yS/ex1.png
 // @match        https://*.tribalwars.com.pt/game.php*
-// @require      https://raw.githubusercontent.com/SEU_UTILIZADOR/MysteryInc/main/MysteryDailies.js
-// @updateURL    https://raw.githubusercontent.com/SEU_UTILIZADOR/MysteryInc/main/MysteryDailies_wrapper.user.js
-// @downloadURL  https://raw.githubusercontent.com/SEU_UTILIZADOR/MysteryInc/main/MysteryDailies_wrapper.user.js
+// @require      https://raw.githubusercontent.com/diogoribeirogit/MysteryInc/main/MysteryDailies.js
+// @updateURL    https://raw.githubusercontent.com/diogoribeirogit/MysteryInc/main/MysteryDailies_wrapper.user.js
+// @downloadURL  https://raw.githubusercontent.com/diogoribeirogit/MysteryInc/main/MysteryDailies_wrapper.user.js
 // @grant        GM_xmlhttpRequest
 // @connect      discord.com
 // ==/UserScript==
